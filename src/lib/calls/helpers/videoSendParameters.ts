@@ -45,7 +45,7 @@ const VIDEO_LAYERS: Record<VideoSendContent, {[layers: number]: VideoLayer[]}> =
   screencast: {
     2: [
       {maxBitrate: 100000, scaleResolutionDownBy: 2},
-      {maxBitrate: 1000000, scaleResolutionDownBy: 1}
+      {maxBitrate: 2500000, scaleResolutionDownBy: 1}
     ],
     1: [{maxBitrate: 1800000}]
   }
